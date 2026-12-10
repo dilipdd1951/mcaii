@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MCAII | Maritime Cybersecurity & Autonomous Infrastructure Institute</title>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="description" content="Maritime Cybersecurity and Autonomous Infrastructure Institute of Georgia Inc (MCAII) - Free MMD Certification & MCR Part 1 Training">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+  <style>
+    :root {
+      --theme-color: #005a9e;
+      --sidebar-width: 290px;
+      --base-font-size: 15px;
+    }
+    .callout {
+      padding: 16px;
+      border-left: 4px solid #005a9e;
+      background-color: #f3f7fb;
+      margin: 16px 0;
+      border-radius: 4px;
+    }
+  </style>
+  <script>
+    var base = ["https", "://cdn.", "jsdelivr", ".net/npm/"].join("");
+    var css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = base + "docsify-themeable@0/dist/css/theme-simple.css";
+    document.head.appendChild(css);
+  </script>
+</head>
+<body>
+  <div id="app">Loading MCAII Maritime Portal...</div>
+  <script>
+    window.$docsify = {
+      name: 'MCAII Training & Institute',
+      repo: '',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        placeholder: 'Search MMD modules, MCR Part 1...',
+        noData: 'No matching topics found.',
+        depth: 3
+      }
+    };
+    var base = ["https", "://cdn.", "jsdelivr", ".net/npm/"].join("");
+    var s1 = document.createElement("script");
+    s1.src = base + "docsify@4/lib/docsify.min.js";
+    s1.onload = function() {
+      var s2 = document.createElement("script");
+      s2.src = base + "docsify@4/lib/plugins/search.min.js";
+      document.body.appendChild(s2);
+    };
+    document.body.appendChild(s1);
+  </script>
+</body>
+</html>
