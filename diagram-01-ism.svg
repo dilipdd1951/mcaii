@@ -1,114 +1,80 @@
+
 # Visual Architecture & Protocol Diagrams (Chapters 1–20)
 
 ---
 
-## 1. IMO MSC.428(98) & NIST CSF Safety Management Lifecycle (Chapters 1–5)
+## 1. IMO MSC.428(98) & ISM Code Cyber Risk Lifecycle (Chapters 1–5)
 
-<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
-  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">IMO MSC.428(98) &amp; ISM CODE CYBER RISK LIFECYCLE</div>
-  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(125px, 1fr)); gap:10px; text-align:center;">
-    <div style="background:#162032; border:1.5px solid #38bdf8; border-radius:8px; padding:12px;">
-      <div style="color:#38bdf8; font-weight:bold; font-size:12px;">1. IDENTIFY</div>
-      <div style="font-size:11px; margin-top:6px;">OT/IT Asset Inventory &amp; Critical Systems</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:12px;">
-      <div style="color:#34d399; font-weight:bold; font-size:12px;">2. PROTECT</div>
-      <div style="font-size:11px; margin-top:6px;">VLAN Segmentation, USB &amp; Access Control</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #fbbf24; border-radius:8px; padding:12px;">
-      <div style="color:#fbbf24; font-weight:bold; font-size:12px;">3. DETECT</div>
-      <div style="font-size:11px; margin-top:6px;">Passive SPAN Logs &amp; Bridge Alarms</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #f87171; border-radius:8px; padding:12px;">
-      <div style="color:#f87171; font-weight:bold; font-size:12px;">4. RESPOND</div>
-      <div style="font-size:11px; margin-top:6px;">Isolate Infected Host &amp; Alert DPA / Flag</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #a78bfa; border-radius:8px; padding:12px;">
-      <div style="color:#a78bfa; font-weight:bold; font-size:12px;">5. RECOVER</div>
-      <div style="font-size:11px; margin-top:6px;">Offline Golden Image &amp; Manual Backup</div>
-    </div>
-  </div>
-  <div style="background:#1e293b; border:1px solid #475569; border-radius:6px; padding:10px; text-align:center; font-size:11.5px; font-weight:bold; margin-top:14px; color:#e2e8f0;">
-    CONTINUOUS ISM CODE AUDIT LOOP: DOC Verification &bull; Annual SMS Review &bull; Port State Control Readiness
-  </div>
-</div>
+```text
++-------------------+     +-------------------+     +-------------------+
 
----
+|   1. IDENTIFY     |     |   2. PROTECT      |     |    3. DETECT      |
+|-------------------|     |-------------------|     |-------------------|
+| - OT/IT Inventory | --> | - VLAN Isolation  | --> | - Passive SPAN    |
+| - Critical Bridge |     | - USB Port Locks  |     | - Bridge Alarms   |
+|   & Engine Assets |     | - Role-Based Auth |     | - Anomaly Logs    |
++-------------------+     +-------------------+     +-------------------+
+          ^                                                   |
+          |                                                   v
++-------------------+                               +-------------------+
 
-## 2. Shipboard IT vs. OT Convergence & Threat Vectors (Chapters 6–12)
+|    5. RECOVER     |                               |    4. RESPOND     |
+|-------------------|                               |-------------------|
+| - Offline Golden  | <---------------------------- | - Isolate Host    |
+|   Image Restore   |   Continuous ISM Audit Loop   | - Manual Fallback |
+| - DR/EP Nav Mode  |   (DOC & Annual SMS Review)   | - Alert DPA/Flag  |
++-------------------+                               +-------------------+
+```
 
-<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
-  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">SHIPBOARD IT vs. OT CONVERGENCE &amp; EXPOSURE VECTORS</div>
-  <div style="display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:center;">
-    <div style="background:#162032; border:1.5px solid #60a5fa; border-radius:8px; padding:14px;">
-      <div style="color:#60a5fa; font-weight:bold; font-size:13px; text-align:center; margin-bottom:8px;">INFORMATION TECHNOLOGY (IT)</div>
-      <div style="font-size:12px; line-height:1.6;">&bull; Master / Chief Eng. Admin PCs<br>&bull; Crew Welfare Wi-Fi &amp; BYOD<br>&bull; Cargo Manifest &amp; Port Email</div>
-      <div style="background:#0f172a; padding:8px; border-radius:5px; margin-top:10px; font-size:11px; text-align:center; color:#fbbf24;">Vectors: Phishing, Ransomware, Rogue APs</div>
-    </div>
-    <div style="color:#f87171; font-weight:bold; font-size:12px; text-align:center;">&#8596;<br>PIVOT</div>
-    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:14px;">
-      <div style="color:#34d399; font-weight:bold; font-size:13px; text-align:center; margin-bottom:8px;">OPERATIONAL TECHNOLOGY (OT)</div>
-      <div style="font-size:12px; line-height:1.6;">&bull; ECDIS, Radar, AIS &amp; Gyrocompass<br>&bull; Propulsion PLCs &amp; Steering Gear<br>&bull; Ballast Water &amp; Cargo Valves</div>
-      <div style="background:#0f172a; padding:8px; border-radius:5px; margin-top:10px; font-size:11px; text-align:center; color:#f87171;">Vectors: Unpatched WinOS, USBs, OEM Modems</div>
-    </div>
-  </div>
-</div>
+| NIST / IMO Function | Shipboard Implementation | Audit Evidence (PSC / SIRE 2.0) |
+| :--- | :--- | :--- |
+| **Identify** | Maintain live register of ECDIS, GNSS, AIS, VDR, and Engine PLCs | Signed OT/IT Asset & Software Inventory |
+| **Protect** | Air-gap or firewall bridge/engine buses from crew Wi-Fi and VSAT | Network Topology Diagram & USB Policy |
+| **Detect** | Monitor switch SPAN ports passively without injecting traffic | SIEM / Edge Alert Logs & Bridge Checklist |
+| **Respond** | Disconnect compromised workstation; switch to backup navigation | Ship-to-Shore Cyber Incident Playbook |
+| **Recover** | Restore clean OS from offline verified media; verify manual controls | Annual Tabletop Drill & Backup Test Log |
 
 ---
 
-## 3. ECDIS Chart-Update Kiosk & Removable Media Quarantine (Chapters 13–20)
+## 2. Shipboard IT vs. OT Convergence & Exposure Vectors (Chapters 6–12)
 
-<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
-  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">SECURE ENC / AVCS CHART UPDATE &amp; USB SANITIZATION WORKFLOW</div>
-  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; text-align:center;">
-    <div style="background:#162032; border:1.5px solid #60a5fa; border-radius:8px; padding:14px;">
-      <div style="color:#60a5fa; font-weight:bold; font-size:12px;">1. SHORE / VSAT DOWNLOAD</div>
-      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Ship Office Admin PC</div>
-      <div style="font-size:11px; color:#94a3b8;">Verify S-63 Digital Signature &amp; SHA-256 Checksum</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #fbbf24; border-radius:8px; padding:14px;">
-      <div style="color:#fbbf24; font-weight:bold; font-size:12px;">2. QUARANTINE SCANNER</div>
-      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Air-Gapped Bridge Kiosk</div>
-      <div style="font-size:11px; color:#94a3b8;">Multi-Engine AV Scan on Dedicated Bridge-Only USB</div>
-    </div>
-    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:14px;">
-      <div style="color:#34d399; font-weight:bold; font-size:12px;">3. PRIMARY / BACKUP ECDIS</div>
-      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Hardware-Locked USB Port</div>
-      <div style="font-size:11px; color:#94a3b8;">Import ENC Update &amp; Log in Bridge USB Register</div>
-    </div>
-  </div>
-</div>
+```text
+================================================================================
+              SHIPBOARD IT vs. OT CONVERGENCE & PIVOT BOUNDARY
+================================================================================
 
-<svg viewBox="0 0 760 220" width="100%" xmlns="http://w3.org">
-  <rect width="760" height="220" rx="8" fill="#0f172a"/>
-  <text x="380" y="26" fill="#38bdf8" font-family="sans-serif" font-size="13.5" font-weight="bold" text-anchor="middle" letter-spacing="1.2">IMO MSC.428(98) &amp; ISM CODE CYBER RISK LIFECYCLE</text>
-  <line x1="150" y1="95" x2="610" y2="95" stroke="#38bdf8" stroke-width="2" stroke-dasharray="5 3"/>
+  [ INFORMATION TECHNOLOGY (IT) ]             [ OPERATIONAL TECHNOLOGY (OT) ]
+  -------------------------------             -------------------------------
+  * Master & Chief Eng. Admin PCs             * ECDIS, Radar, AIS & Gyro
+  * Crew Welfare Wi-Fi & BYOD                 * Main Engine & Steering PLCs
+  * Cargo Manifest & Port Email               * Ballast Water & Cargo Valves
+                 |                                           ^
+                 +------->  [ FIREWALL / IDMZ ]  ------------+
+                           (Strict One-Way Diode
+                            & Jump-Host Boundary)
 
-  <rect x="24" y="54" width="128" height="82" rx="8" fill="#162032" stroke="#38bdf8" stroke-width="1.5"/>
-  <text x="88" y="80" fill="#38bdf8" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">1. IDENTIFY</text>
-  <text x="88" y="100" fill="#f8fafc" font-family="sans-serif" font-size="10" text-anchor="middle">OT/IT Asset Inventory</text>
-  <text x="88" y="116" fill="#94a3b8" font-family="sans-serif" font-size="9.5" text-anchor="middle">&amp; Critical Systems</text>
+  IT Priority: Confidentiality                OT Priority: Safety & 24/7 Uptime
+  IT Threats : Phishing, Ransomware           OT Threats : Unpatched OS, USBs
+================================================================================
+```
 
-  <rect x="170" y="54" width="128" height="82" rx="8" fill="#162032" stroke="#34d399" stroke-width="1.5"/>
-  <text x="234" y="80" fill="#34d399" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">2. PROTECT</text>
-  <text x="234" y="100" fill="#f8fafc" font-family="sans-serif" font-size="10" text-anchor="middle">VLAN Segmentation,</text>
-  <text x="234" y="116" fill="#94a3b8" font-family="sans-serif" font-size="9.5" text-anchor="middle">USB &amp; Access Control</text>
+---
 
-  <rect x="316" y="54" width="128" height="82" rx="8" fill="#162032" stroke="#fbbf24" stroke-width="1.5"/>
-  <text x="380" y="80" fill="#fbbf24" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">3. DETECT</text>
-  <text x="380" y="100" fill="#f8fafc" font-family="sans-serif" font-size="10" text-anchor="middle">Passive SPAN Logs</text>
-  <text x="380" y="116" fill="#94a3b8" font-family="sans-serif" font-size="9.5" text-anchor="middle">&amp; Bridge Alarms</text>
+## 3. ECDIS Chart-Update Kiosk & USB Sanitization Workflow (Chapters 13–20)
 
-  <rect x="462" y="54" width="128" height="82" rx="8" fill="#162032" stroke="#f87171" stroke-width="1.5"/>
-  <text x="526" y="80" fill="#f87171" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">4. RESPOND</text>
-  <text x="526" y="100" fill="#f8fafc" font-family="sans-serif" font-size="10" text-anchor="middle">Isolate Infected Host</text>
-  <text x="526" y="116" fill="#94a3b8" font-family="sans-serif" font-size="9.5" text-anchor="middle">&amp; Alert DPA / Flag</text>
+```text
++-----------------------+      +-----------------------+      +-----------------------+
 
-  <rect x="608" y="54" width="128" height="82" rx="8" fill="#162032" stroke="#a78bfa" stroke-width="1.5"/>
-  <text x="672" y="80" fill="#a78bfa" font-family="sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle">5. RECOVER</text>
-  <text x="672" y="100" fill="#f8fafc" font-family="sans-serif" font-size="10" text-anchor="middle">Offline Golden Image</text>
-  <text x="672" y="116" fill="#94a3b8" font-family="sans-serif" font-size="9.5" text-anchor="middle">&amp; Manual Backup</text>
+|  1. SHORE / VSAT PC   |      | 2. QUARANTINE KIOSK   |      | 3. BRIDGE ECDIS UNIT  |
+|-----------------------|      |-----------------------|      |-----------------------|
+| - Download ENC / AVCS | ---> | - Air-Gapped Scanner  | ---> | - Hardware-Locked USB |
+| - Verify S-63 Sig &   |      | - Dual-Engine AV Scan |      | - Import ENC Update   |
+|   SHA-256 Checksum    |      | - Bridge-Only USB     |      | - Log in USB Register |
++-----------------------+      +-----------------------+      +-----------------------+
+```
 
-  <rect x="80" y="156" width="600" height="40" rx="6" fill="#1e293b" stroke="#475569" stroke-width="1.2"/>
-  <text x="380" y="180" fill="#e2e8f0" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">CONTINUOUS ISM CODE AUDIT LOOP: DOC Verification &bull; Annual SMS Review &bull; Port State Control Readiness</text>
-</svg>
+| Stage | Security Control | Purpose |
+| :--- | :--- | :--- |
+| **1. Download** | Verify S-63 digital certificate & SHA-256 hash | Prevents tampered or corrupted chart cells |
+| **2. Quarantine** | Scan dedicated bridge USB on standalone offline kiosk | Blocks autorun worms and USB-borne malware |
+| **3. ECDIS Import** | Use physically locked/supervised port; log serial number | Enforces accountability and clean chain of custody |
