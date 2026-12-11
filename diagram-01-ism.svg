@@ -1,3 +1,83 @@
+# Visual Architecture & Protocol Diagrams (Chapters 1–20)
+
+---
+
+## 1. IMO MSC.428(98) & NIST CSF Safety Management Lifecycle (Chapters 1–5)
+
+<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
+  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">IMO MSC.428(98) &amp; ISM CODE CYBER RISK LIFECYCLE</div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(125px, 1fr)); gap:10px; text-align:center;">
+    <div style="background:#162032; border:1.5px solid #38bdf8; border-radius:8px; padding:12px;">
+      <div style="color:#38bdf8; font-weight:bold; font-size:12px;">1. IDENTIFY</div>
+      <div style="font-size:11px; margin-top:6px;">OT/IT Asset Inventory &amp; Critical Systems</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:12px;">
+      <div style="color:#34d399; font-weight:bold; font-size:12px;">2. PROTECT</div>
+      <div style="font-size:11px; margin-top:6px;">VLAN Segmentation, USB &amp; Access Control</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #fbbf24; border-radius:8px; padding:12px;">
+      <div style="color:#fbbf24; font-weight:bold; font-size:12px;">3. DETECT</div>
+      <div style="font-size:11px; margin-top:6px;">Passive SPAN Logs &amp; Bridge Alarms</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #f87171; border-radius:8px; padding:12px;">
+      <div style="color:#f87171; font-weight:bold; font-size:12px;">4. RESPOND</div>
+      <div style="font-size:11px; margin-top:6px;">Isolate Infected Host &amp; Alert DPA / Flag</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #a78bfa; border-radius:8px; padding:12px;">
+      <div style="color:#a78bfa; font-weight:bold; font-size:12px;">5. RECOVER</div>
+      <div style="font-size:11px; margin-top:6px;">Offline Golden Image &amp; Manual Backup</div>
+    </div>
+  </div>
+  <div style="background:#1e293b; border:1px solid #475569; border-radius:6px; padding:10px; text-align:center; font-size:11.5px; font-weight:bold; margin-top:14px; color:#e2e8f0;">
+    CONTINUOUS ISM CODE AUDIT LOOP: DOC Verification &bull; Annual SMS Review &bull; Port State Control Readiness
+  </div>
+</div>
+
+---
+
+## 2. Shipboard IT vs. OT Convergence & Threat Vectors (Chapters 6–12)
+
+<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
+  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">SHIPBOARD IT vs. OT CONVERGENCE &amp; EXPOSURE VECTORS</div>
+  <div style="display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:center;">
+    <div style="background:#162032; border:1.5px solid #60a5fa; border-radius:8px; padding:14px;">
+      <div style="color:#60a5fa; font-weight:bold; font-size:13px; text-align:center; margin-bottom:8px;">INFORMATION TECHNOLOGY (IT)</div>
+      <div style="font-size:12px; line-height:1.6;">&bull; Master / Chief Eng. Admin PCs<br>&bull; Crew Welfare Wi-Fi &amp; BYOD<br>&bull; Cargo Manifest &amp; Port Email</div>
+      <div style="background:#0f172a; padding:8px; border-radius:5px; margin-top:10px; font-size:11px; text-align:center; color:#fbbf24;">Vectors: Phishing, Ransomware, Rogue APs</div>
+    </div>
+    <div style="color:#f87171; font-weight:bold; font-size:12px; text-align:center;">&#8596;<br>PIVOT</div>
+    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:14px;">
+      <div style="color:#34d399; font-weight:bold; font-size:13px; text-align:center; margin-bottom:8px;">OPERATIONAL TECHNOLOGY (OT)</div>
+      <div style="font-size:12px; line-height:1.6;">&bull; ECDIS, Radar, AIS &amp; Gyrocompass<br>&bull; Propulsion PLCs &amp; Steering Gear<br>&bull; Ballast Water &amp; Cargo Valves</div>
+      <div style="background:#0f172a; padding:8px; border-radius:5px; margin-top:10px; font-size:11px; text-align:center; color:#f87171;">Vectors: Unpatched WinOS, USBs, OEM Modems</div>
+    </div>
+  </div>
+</div>
+
+---
+
+## 3. ECDIS Chart-Update Kiosk & Removable Media Quarantine (Chapters 13–20)
+
+<div style="background:#0f172a; padding:22px; border-radius:10px; border:1px solid #334155; color:#f8fafc; font-family:sans-serif; margin:16px 0;">
+  <div style="text-align:center; color:#38bdf8; font-weight:bold; font-size:14px; letter-spacing:1px; margin-bottom:16px;">SECURE ENC / AVCS CHART UPDATE &amp; USB SANITIZATION WORKFLOW</div>
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; text-align:center;">
+    <div style="background:#162032; border:1.5px solid #60a5fa; border-radius:8px; padding:14px;">
+      <div style="color:#60a5fa; font-weight:bold; font-size:12px;">1. SHORE / VSAT DOWNLOAD</div>
+      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Ship Office Admin PC</div>
+      <div style="font-size:11px; color:#94a3b8;">Verify S-63 Digital Signature &amp; SHA-256 Checksum</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #fbbf24; border-radius:8px; padding:14px;">
+      <div style="color:#fbbf24; font-weight:bold; font-size:12px;">2. QUARANTINE SCANNER</div>
+      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Air-Gapped Bridge Kiosk</div>
+      <div style="font-size:11px; color:#94a3b8;">Multi-Engine AV Scan on Dedicated Bridge-Only USB</div>
+    </div>
+    <div style="background:#162032; border:1.5px solid #34d399; border-radius:8px; padding:14px;">
+      <div style="color:#34d399; font-weight:bold; font-size:12px;">3. PRIMARY / BACKUP ECDIS</div>
+      <div style="font-size:12px; font-weight:bold; margin:6px 0;">Hardware-Locked USB Port</div>
+      <div style="font-size:11px; color:#94a3b8;">Import ENC Update &amp; Log in Bridge USB Register</div>
+    </div>
+  </div>
+</div>
 
 <svg viewBox="0 0 760 220" width="100%" xmlns="http://w3.org">
   <rect width="760" height="220" rx="8" fill="#0f172a"/>
