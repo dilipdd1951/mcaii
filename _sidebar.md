@@ -1,3 +1,4 @@
+
 * **Institute Home**
   * [MCAII Overview & Mission](README.md)
   * [Contact & Global Offices](README.md#contact--global-offices)
@@ -10,6 +11,10 @@
   * [Module 4: Connectivity & Incident Response (Ch. 21–35)](module-4-connectivity-ir.md)
   * [Module 5: Audits, Orals & SIRE 2.0 Prep (Ch. 36–40)](module-5-audits-orals.md)
   * [Common Man's IT/OT Dictionary](glossary.md)
+
+* **Visual Architecture & Protocol Diagrams**
+  * [Diagrams: Chapters 1–20](diagrams-01-20.md)
+  * [Diagrams: Chapters 21–40](diagrams-21-40.md)
 
 * **Hands-On Open Labs (Python & Free Tools)**
   * [40 Indianized Maritime Cyber Labs](labs-catalog.md)
