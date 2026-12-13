@@ -30,7 +30,8 @@ Across global shipping, too much maritime cybersecurity training stops at high-l
 * **Built by Mariners & Cloud Architects, Not Desk Auditors:** Designed from the bridge and engine room up—combining 50+ years of combined deep-sea Radio Officer, GMDSS, and Radar maintenance experience with enterprise cloud security architecture.
 * **Hands-On Open-Source Labs, Not Passive Lectures:** Every candidate practices real packet inspection, NMEA/AIS spoofing detection, Modbus register validation, and Safe-State manual fallbacks using practical Python simulations.
 * **Engineered to Pass Real-World Inspections:** Prepares officers and crews not just to hold a certificate, but to pass live **MMD oral examinations, Port State Control (PSC) checks, and OCIMF SIRE 2.0** crew interviews with confidence.
-
+## Global Reach Anchored in the World's Core Officer Corps
+According to the **2026 BIMCO-ICS Seafarer Workforce Report**, India is the world's second-largest supplier of maritime talent, providing **311,936 active seafarers (12.16% of the global workforce)** and **140,718 certified deck and engine officers (13.41% of all officers worldwide)**—with roughly **90% serving aboard foreign-flagged international merchant fleets**. Aligned with the Government of India's **"Mission 20%"** maritime vision to expand India's global seafarer share to 1 in every 5 mariners, MCAII's flagship **Vessel Cyber Readiness (VCR-101)** curriculum equips both Indian and international officers to master **DG Shipping / MMD oral exams**, **USCG and Paris MoU Port State Control**, and **OCIMF SIRE 2.0** inspections across every major shipping lane.
 ---
 
 ## Impact & Founding Leadership
