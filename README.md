@@ -25,9 +25,12 @@ Education and certification pathways that carry cyber defense skills into the ma
 
 ## Why MCAII Certification Stands Apart: Operational Readiness Over Checkbox Compliance
 Across global shipping, too much maritime cybersecurity training stops at high-level slide decks designed merely to check a regulatory box on paper. A certificate on the bulkhead will not stop a spoofed GPS signal in a congested strait or prevent a malware-infected USB stick from freezing an ECDIS console.
+
 ---
+
 ## Global Reach Anchored in the World's Core Officer Corps
 According to the **2026 BIMCO-ICS Seafarer Workforce Report**, India is the world's second-largest supplier of maritime talent, providing **311,936 active seafarers (12.16% of the global workforce)** and **140,718 certified deck and engine officers (13.41% of all officers worldwide)**—with roughly **90% serving aboard foreign-flagged international merchant fleets**. Aligned with the Government of India's **"Mission 20%"** maritime vision to expand India's global seafarer share to 1 in every 5 mariners, MCAII's flagship **Vessel Cyber Readiness (VCR-101)** curriculum equips both Indian and international officers to master **DG Shipping / MMD oral exams**, **USCG and Paris MoU Port State Control**, and **OCIMF SIRE 2.0** inspections across every major shipping lane.
+
 ---
 
 **MCAII bridges the gap between regulatory paperwork and live shipboard survival:**
