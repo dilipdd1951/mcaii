@@ -10,5 +10,8 @@
 * [Module 5: Audits, MMD Orals & SIRE 2.0 Prep](module-5-audits-orals.md)
 * [Common Man's IT/OT Dictionary](glossary.md)
 
+### USCG & MTSA Compliance
+* [USCG 33 CFR 101 & CySO Training](uscg-training.md)
+
 ### Hands-On Open Labs
 * [MCAII Cyber Labs Catalog](labs-catalog.md)
