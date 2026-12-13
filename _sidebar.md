@@ -1,6 +1,5 @@
 ### Institute Home
 * [MCAII Overview & Mission](README.md)
-* [Contact & Global Offices](README.md#contact--global-offices)
 
 ### Vessel Cyber Readiness (VCR-101)
 * [VCR-101 Curriculum & MMD Roadmap](mcr-part1-overview.md)
