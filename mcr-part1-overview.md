@@ -20,6 +20,13 @@ This self-paced training portal is structured in a clean, bite-sized, low-bandwi
 
 ---
 
+**Why VCR-101 Starts with the World's Core Officer Corps:** Per the **2026 BIMCO-ICS Seafarer Workforce Report**, India supplies **140,718 certified officers (13.41% of the global officer workforce)** and **311,936 total seafarers (12.16% worldwide)**, with ~90% sailing on international foreign-flagged vessels. Built in alignment with India's **"Mission 20%"** maritime roadmap and international IMO/IACS standards, VCR-101 prepares officers for **MMD CoC oral exams** as well as global **SIRE 2.0** and **Port State Control (PSC)** vetting worldwide.
+
+
+---
+
+
+
 ## MMD & Rank Certification Tracks (VCR-101)
 1. **Deck Department:** 2nd Mate (FG), Chief Mate (FG), Master (FG) — *Vessel Cyber Readiness (VCR-101)*
 2. **Engine Department:** MEO Class IV, Class II, Class I — *Vessel Cyber Readiness (VCR-101)*
