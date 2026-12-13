@@ -1,5 +1,5 @@
-# Module 4: Connectivity, Identity & Incident Response (Chapters 21–35)
-**Estimated Time:** 50 Minutes | **Track:** MMD Certification – MCR Part 1 | **CSO & Ship-Shore Core**
+# Module 4: Satellite Comms, VLANs & Incident Response
+**Estimated Time:** 45 Minutes | **Track:** Vessel Cyber Readiness (VCR-101) – CSO & Ship-Shore Core | **Difficulty:** Foundational
 
 ---
 
@@ -12,9 +12,9 @@ By the end of this module, you will be able to:
 
 ---
 
-## Unit 2: Maritime WAN Segregation, BEC & IDMZ Bastion (Chapters 21–23)
+## Unit 2: Maritime WAN Segregation, BEC & IDMZ Bastion
 
-### 1. Multi-Bearer Maritime WAN & VLAN Segregation (Chapter 21)
+### 1. Multi-Bearer Maritime WAN & VLAN Segregation
 In the Shipboard Communications Rack (VSAT / Starlink / LTE), two controls are mandatory:
 1. **Strict VLAN Segregation & Firewall ACLs** separating Crew Wi-Fi, Business IT, and OT networks.
 2. **Changing all default modem/router admin passwords** and disabling external WAN web-management access.
@@ -30,12 +30,12 @@ In the Shipboard Communications Rack (VSAT / Starlink / LTE), two controls are m
        └── VLAN 30 (OT Conduit) ──► Strict One-Way / Filtered Bridge & ECR
 ```
 
-### 2. Business Email Compromise (BEC) Persistence Traps (Chapter 22)
+### 2. Business Email Compromise (BEC) Persistence Traps
 If a Master's or Port Agent's email is compromised during bunker or port disbursement payments, **simply resetting the password is not enough**. You must also remove two hidden persistence mechanisms:
 1. **Malicious Inbox / Auto-Forwarding Rules** silently copying invoices to an external address.
 2. **Unauthorized OAuth Third-Party App Grants** (a "valet key" that keeps reading emails even after a password change).
 
-### 3. Third-Party Vendor Remote Access: IDMZ Bastion (Chapter 23)
+### 3. Third-Party Vendor Remote Access: IDMZ Bastion
 Never allow an engine or radar manufacturer to connect from shore directly into onboard controllers. Route them through an **Industrial DMZ (IDMZ) Jump Host** sandwiched between two firewalls, unlocked only via a signed Master/Chief Engineer Work Permit:
 
 ```text
@@ -52,7 +52,7 @@ Never allow an engine or radar manufacturer to connect from shore directly into 
 
 ---
 
-## Unit 3: EDR Rules, Identity & Fleet SaaS Staging (Chapters 24–27)
+## Unit 3: EDR Rules, Identity & Fleet SaaS Staging
 
 | Deploy EDR (With Offline Rules) | NEVER Deploy EDR (Type-Approved / Real-Time) |
 | :--- | :--- |
@@ -60,14 +60,14 @@ Never allow an engine or radar manufacturer to connect from shore directly into 
 | • Captain / Chief Engineer Admin PCs | • VDR & GMDSS Terminals |
 | • PMS Workstations & Air-Gapped USB Scan PC | • Main Engine / Cargo PLCs & Governors |
 
-* **Eliminating Shared Bridge/ECR Accounts (Chapter 25):** Enforce individual named user accounts on IT/PMS systems, revoke accounts on the exact day of crew sign-off, and keep sealed physical **"Break-Glass"** emergency credentials in the Master's/Chief Engineer's safe.
-* **Fleet Cloud SaaS Staging (Chapter 26):** Route shore-pushed ECDIS routes or engine setpoints into a **staging folder** requiring human-in-the-loop Master/Chief Engineer manual appraisal before execution.
+* **Eliminating Shared Bridge/ECR Accounts:** Enforce individual named user accounts on IT/PMS systems, revoke accounts on the exact day of crew sign-off, and keep sealed physical **"Break-Glass"** emergency credentials in the Master's/Chief Engineer's safe.
+* **Fleet Cloud SaaS Staging:** Route shore-pushed ECDIS routes or engine setpoints into a **staging folder** requiring human-in-the-loop Master/Chief Engineer manual appraisal before execution.
 
 ---
 
-## Unit 4: SDR Jamming Detection & Live Incident Response (Chapters 28–35)
+## Unit 4: SDR Jamming Detection & Live Incident Response
 
-### SDR L1-Band Spectrogram (1575.42 MHz) (Chapter 31)
+### SDR L1-Band Spectrogram (1575.42 MHz)
 A small USB **Software-Defined Radio (SDR)** plugged into a bridge laptop visually proves external RF interference versus hardware failure:
 
 ```text
@@ -75,7 +75,7 @@ Normal Sky Noise:   | .  .   .    .  .   .  . |  (Quiet, uniform low floor)
 GNSS Jammer Active: | ███████████████████████ |  (Bright solid vertical bar flooding L1!)
 ```
 
-### The Safe-State Principle & 3-2-1 Ransomware Recovery (Chapters 32–33)
+### The Safe-State Principle & 3-2-1 Ransomware Recovery
 > **The Safe-State Principle:** *"Always stabilize the physical safety of navigation, propulsion, steering, and cargo containment manually before attempting any IT/OT technical troubleshooting or rebooting."*
 
 ```text
@@ -92,8 +92,8 @@ GNSS Jammer Active: | ███████████████████�
 ```
 
 * **Shipboard 3-2-1 Backup Rule:** Maintain **3** copies of critical data, on **2** different media types, with at least **1** copy stored physically offline/air-gapped in the Master's/Chief Engineer's safe. **Never restore into a live network** until the entry vector is closed and the host is wiped clean.
-* **Cascade Triage (Chapter 34):** **1. Stop** (manual fallback) → **2. Stabilize** (isolate switch segments) → **3. Investigate** (check 24V DC power faults vs. cyber attack).
-* **Out-of-Band Reporting (Chapter 35):** Never send your First Notification to the DPA over a potentially compromised ship email server—use **satellite voice (Inmarsat/Iridium)** or a clean mobile phone.
+* **Cascade Triage:** **1. Stop** (manual fallback) → **2. Stabilize** (isolate switch segments) → **3. Investigate** (check 24V DC power faults vs. cyber attack).
+* **Out-of-Band Reporting:** Never send your First Notification to the DPA over a potentially compromised ship email server—use **satellite voice (Inmarsat/Iridium)** or a clean mobile phone.
 
 ---
 
@@ -131,3 +131,12 @@ GNSS Jammer Active: | ███████████████████�
 <summary><strong>Show Answer</strong></summary>
 <p><strong>Correct Answer: B.</strong> Out-of-band communication ensures your crisis reporting to the DPA and Flag State remains confidential and unmonitored by the attacker.</p>
 </details>
+
+---
+
+## Unit 6: Module 4 Quick Recap
+* **Segment WAN traffic with strict VLANs** and lock down default modem/router credentials.
+* **Never install EDR on type-approved bridge or engine equipment**—use an IDMZ Bastion Jump Host with a signed Work Permit for vendor remote support.
+* **Safe-State First:** Stabilize navigation and propulsion manually before touching IT cables, and send initial DPA notifications out-of-band.
+* **Next Step:** Proceed to **[Module 5: Audits, MMD Orals & SIRE 2.0 Prep &rarr;](module-5-audits-orals.md)**
+

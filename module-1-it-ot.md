@@ -1,5 +1,5 @@
-# Module 1: Foundations of Shipboard IT & OT Systems
-**Estimated Time:** 35 Minutes | **Track:** MMD Certification – MCR Part 1 | **Difficulty:** Foundational
+# Module 1: Shipboard IT/OT & Regulatory Mandates
+**Estimated Time:** 35 Minutes | **Track:** Vessel Cyber Readiness (VCR-101) – MMD & Global Track | **Difficulty:** Foundational
 
 ---
 
@@ -8,6 +8,7 @@ By the end of this module, you will be able to:
 * Distinguish between **Information Technology (IT)** and **Operational Technology (OT)** aboard a modern vessel.
 * Identify the physical and digital bridges where shore-based networks meet shipboard navigation and engine equipment.
 * Understand why traditional "air-gapped" vessel assumptions no longer protect modern ships.
+* Explain how **IMO Resolution MSC.428(98)**, **IACS UR E26/E27**, and **DG Shipping / MMD** rules apply to daily watchkeeping.
 
 ---
 
@@ -36,7 +37,16 @@ Modern vessels rely on continuous satellite and radio links that expose onboard 
 
 ---
 
-## Unit 4: Knowledge Check (Self-Assessment)
+## Unit 4: Core Maritime Cyber Regulations
+Every officer should be ready to explain these four public regulatory pillars during **MMD oral exams** and **Port State Control (PSC)** inspections:
+* **IMO Resolution MSC.428(98):** Requires shipping companies to address cyber risks within their **ISM Code Safety Management System (SMS)** during annual Document of Compliance (DOC) and Safety Management Certificate (SMC) audits.
+* **IACS UR E26 & E27 (Mandatory from July 2024):** Establishes mandatory cyber resilience requirements for newbuild vessels—**UR E26** covers whole-ship network integration and segmentation, while **UR E27** governs third-party onboard equipment and vendor systems.
+* **BIMCO Guidelines on Cyber Security Onboard Ships:** The global industry benchmark for shipboard risk assessment, USB control, network segregation, and incident recovery.
+* **DG Shipping & MMD Expectations:** Indian Flag and MMD examiners evaluate whether candidates know where their vessel's **Cyber Incident Response Plan (CIRP)** is kept, how to isolate compromised bridge/engine consoles, and how to revert safely to manual watchkeeping.
+
+---
+
+## Unit 5: Knowledge Check (Self-Assessment)
 Test your understanding before moving to Module 2. Click on **Show Answer** to verify your choice.
 
 **Question 1: On a merchant vessel, what is the highest security priority for Operational Technology (OT) systems such as ECDIS and steering gear controls?**
@@ -63,7 +73,9 @@ Test your understanding before moving to Module 2. Click on **Show Answer** to v
 
 ---
 
-## Unit 5: Module 1 Quick Recap
+## Unit 6: Module 1 Quick Recap
 * **IT manages information** (emails, crew internet, cargo paperwork); **OT controls physical ship operations** (navigation, propulsion, ballast).
 * **Air-gaps are a myth:** USB drives, vendor laptops, and satellite telemetry links connect shipboard OT to the outside world.
-* **Next Step:** Proceed to **Module 2: Maritime Regulatory Framework** to review IMO Resolution MSC.428(98) and MMD inspection requirements.
+* **Regulatory anchor:** Cyber risk management is mandatory under **IMO Resolution MSC.428(98)** inside your vessel's ISM Safety Management System.
+* **Next Step:** Proceed to **[Module 2: Bridge & Navigation System Security &rarr;](module-2-navigation.md)**
+

@@ -1,5 +1,5 @@
-# Module 3: Vessel OT & Control System Security (Chapters 13–20)
-**Estimated Time:** 45 Minutes | **Track:** MMD Certification – MCR Part 1 | **Engine Core**
+# Module 3: Engine Room & Propulsion OT Defense
+**Estimated Time:** 35 Minutes | **Track:** Vessel Cyber Readiness (VCR-101) – Engine & OT Core | **Difficulty:** Foundational
 
 ---
 
@@ -12,14 +12,14 @@ By the end of this module, you will be able to:
 
 ---
 
-## Unit 2: IEC 62443 Zones & Conduits (Chapters 13–14)
+## Unit 2: IEC 62443 Zones & Conduits
 Under **IACS UR E26** (whole-vessel cyber resilience) and **IEC 62443**, shipboard networks cannot be flat:
 * **Zone:** A group of shipboard assets sharing identical safety and security requirements (e.g., Propulsion & Steering OT Zone, Cargo Control Zone, Crew Wi-Fi Zone).
 * **Conduit:** The strictly controlled, firewalled communication pathway regulating traffic between two Zones.
 
 ---
 
-## Unit 3: Modbus Spoofing & Physical Multi-Source Validation (Chapters 15–17)
+## Unit 3: Modbus Spoofing & Physical Multi-Source Validation
 Industrial protocols like **Modbus TCP (Port 502)**, **DNP3**, and **PROFINET** were built for speed and reliability—not security. Modbus executes commands without passwords or encryption.
 
 ### Critical Modbus TCP Function Codes (Exam Shortcut)
@@ -39,7 +39,7 @@ Industrial protocols like **Modbus TCP (Port 502)**, **DNP3**, and **PROFINET** 
 If the Engine Control Room (ECR) HMI displays Main Engine jacket cooling water at a normal 82°C while the local engine-side mechanical thermometer reads 96°C, <strong>always trust the local physical gauge</strong>. Inform the Chief Engineer and Bridge immediately, reduce load if required, and switch to local manual control.
 </div>
 
-### Post-Service PLC & Governor Verification (Chapter 16)
+### Post-Service PLC & Governor Verification
 After any shore technician services a Main Engine Governor or PLC in port:
 1. Compare post-service configuration **SHA-256 checksums/hashes** against the approved sea-trial baseline.
 2. Confirm the PLC physical key-switch is returned from `PROGRAM` back to **`RUN`**.
@@ -47,16 +47,16 @@ After any shore technician services a Main Engine Governor or PLC in port:
 
 ---
 
-## Unit 4: Passive Monitoring vs. Active Scanning & ESD Independence (Chapters 18–20)
-* **Why Active Scanning Crashes Marine PLCs (Chapter 18):** Legacy marine PLCs and serial-to-Ethernet converters have fragile network buffers. Running an active IT scanner (such as Nmap or Nessus) on a live ECR network can freeze controllers and cause a propulsion trip or electrical blackout. Always use a **passive SPAN / Mirror port** on the switch to inspect traffic silently.
-* **Mandatory BPCS vs. SIS / ESD Independence (Chapter 19):**
+## Unit 4: Passive Monitoring vs. Active Scanning & ESD Independence
+* **Why Active Scanning Crashes Marine PLCs:** Legacy marine PLCs and serial-to-Ethernet converters have fragile network buffers. Running an active IT scanner (such as Nmap or Nessus) on a live ECR network can freeze controllers and cause a propulsion trip or electrical blackout. Always use a **passive SPAN / Mirror port** on the switch to inspect traffic silently.
+* **Mandatory BPCS vs. SIS / ESD Independence:**
 
 ```text
 [ Normal IAS / Automation Switch (BPCS) ] ◄──X── NO CONNECTION ALLOWED! ──X──► [ Emergency Shutdown (SIS/ESD) ]
   (Normal Speed/Temp Control)                                                    (Hardwired Overspeed / Flame Trip)
 ```
 
-* **Vessel Cyber Containment Sequence (Chapter 20):** Unlike shore IT where you immediately power off servers, at sea you **never shut down propulsion, steering, or power first**. Place machinery in **Safe-State local manual control**, then disconnect only the IT-to-OT bridge cable.
+* **Vessel Cyber Containment Sequence:** Unlike shore IT where you immediately power off servers, at sea you **never shut down propulsion, steering, or power first**. Place machinery in **Safe-State local manual control**, then disconnect only the IT-to-OT bridge cable.
 
 ---
 
@@ -94,3 +94,12 @@ After any shore technician services a Main Engine Governor or PLC in port:
 <summary><strong>Show Answer</strong></summary>
 <p><strong>Correct Answer: B.</strong> Under IACS UR E26/E27 and IEC 62443, safety shutdown loops (overspeed, boiler flame safeguard, cargo high-high ESD) must stay completely independent from normal automation.</p>
 </details>
+
+---
+
+## Unit 6: Module 3 Quick Recap
+* **Segment with IEC 62443 Zones & Conduits:** Keep propulsion, cargo, business IT, and crew Wi-Fi strictly isolated.
+* **Physical Multi-Source Validation:** Always verify suspicious ECR HMI readings against local mechanical gauges.
+* **Passive monitoring only:** Never run active vulnerability scans on live marine PLCs, and keep SIS/ESD loops completely separate from BPCS networks.
+* **Next Step:** Proceed to **[Module 4: Satellite Comms, VLANs & Incident Response &rarr;](module-4-connectivity-ir.md)**
+

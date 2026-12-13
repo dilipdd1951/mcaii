@@ -3,7 +3,7 @@
 
 A 501(c)(3) public-private cooperative protecting critical maritime supply chains, fleets, and port infrastructure from cyber-disruption through operational audits, compliance frameworks, and free seafarer workforce training.
 
-> **Free MMD Training Initiative:** Explore our self-paced, Microsoft Learn-style training modules for **Part 1 of MCR across all MMD certifications** using the navigation menu on the left.
+> **Free MMD & Global Seafarer Training Initiative:** Explore our self-paced, low-bandwidth training modules for **[Vessel Cyber Readiness (VCR-101) across all MMD certifications](mcr-part1-overview.md)** using the navigation menu on the left.
 
 ---
 
@@ -27,14 +27,14 @@ Education and certification pathways that carry cyber defense skills into the ma
 Across global shipping, too much maritime cybersecurity training stops at high-level slide decks designed merely to check a regulatory box on paper. A certificate on the bulkhead will not stop a spoofed GPS signal in a congested strait or prevent a malware-infected USB stick from freezing an ECDIS console.
 
 **MCAII bridges the gap between regulatory paperwork and live shipboard survival:**
-* **Built by Mariners & Cloud Architects, Not Desk Auditors:** Designed from the bridge and engine room up—combining 50+ years of combined deep-sea Radio Officer, GMDSS, and Radar maintenance experience with enterprise cloud security architecture.
+* **Built by Mariners & Cloud Architects, Not Desk Auditors:** Designed from the bridge and engine room up—combining 40+ years of combined deep-sea Radio Officer, GMDSS, and Radar maintenance experience with enterprise cloud security architecture.
 * **Hands-On Open-Source Labs, Not Passive Lectures:** Every candidate practices real packet inspection, NMEA/AIS spoofing detection, Modbus register validation, and Safe-State manual fallbacks using practical Python simulations.
 * **Engineered to Pass Real-World Inspections:** Prepares officers and crews not just to hold a certificate, but to pass live **MMD oral examinations, Port State Control (PSC) checks, and OCIMF SIRE 2.0** crew interviews with confidence.
 
 ---
 
 ## Impact & Founding Leadership
-* **50+ Years of Combined Expertise:** Led by a veteran Radio Officer (British MRGC, Radar Maintenance Certificate, GMDSS Endorsement) and Enterprise Cloud Security Architect (Microsoft AZ-500 & M365 Certified).
+* **40+ Years of Combined Expertise:** Led by a veteran Radio Officer (British MRGC, Radar Maintenance Certificate, GMDSS Endorsement) and Enterprise Cloud Security Architect (Microsoft AZ-500 & M365 Certified).
 * **5.3M+ TEUs & 2,000+ Annual Vessel Calls:** Engineered to protect major port ecosystems like the Port of Savannah and international shipping fleets.
 * **Neutral Public-Private Convener:** Bringing together government maritime authorities, shipping operators, and research partners to study and defend against shared operational risks.
 

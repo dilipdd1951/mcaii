@@ -1,5 +1,5 @@
-# Common Man's Dictionary: Maritime IT & OT Terms (Chapters 1–40)
-**Quick-Reference Glossary for Seafarers & MMD Candidates**
+# Common Man's Dictionary: Maritime IT & OT Terms
+**Quick-Reference Glossary for Seafarers & MMD Candidates (VCR-101)**
 
 Use the search bar on the top left to look up any technical acronym or term instantly.
 

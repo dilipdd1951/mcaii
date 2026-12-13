@@ -1,6 +1,5 @@
-
-# Module 5: Compliance, Audits & MMD / SIRE 2.0 Oral Prep (Chapters 36–40)
-**Estimated Time:** 45 Minutes | **Track:** MMD Certification – MCR Part 1 | **Audit & Oral Mastery**
+# Module 5: Audits, MMD Orals & SIRE 2.0 Prep
+**Estimated Time:** 30 Minutes | **Track:** Vessel Cyber Readiness (VCR-101) – Audit & Oral Mastery | **Difficulty:** Foundational
 
 ---
 
@@ -13,7 +12,7 @@ By the end of this module, you will be able to:
 
 ---
 
-## Unit 2: Risk Scoring, IMO Audit Evidence & STCW VI/6 (Chapters 36–39)
+## Unit 2: Risk Scoring, IMO Audit Evidence & STCW VI/6
 
 ```text
   [ 1. Asset Inventory & Safety Risk Register ] ──► [ 2. SMS Procedures & Port Locks ]
@@ -22,21 +21,21 @@ By the end of this module, you will be able to:
   [ 4. SIRE 2.0 / PSC / DOC Audit & Lessons ] ◄── [ 3. Quarterly Crew Drills & Logs ]
 ```
 
-* **Safety Risk Register (Chapter 36):** Never score vessel risk by hardware replacement price. A $500 NMEA multiplexer or $2,000 PLC has low dollar cost, yet its failure can cause a grounding, collision, or loss of life.
-* **5 Documentary Artifacts for IMO MSC.428(98) Audits (Chapter 37):**
+* **Safety Risk Register:** Never score vessel risk by hardware replacement price. A $500 NMEA multiplexer or $2,000 PLC has low dollar cost, yet its failure can cause a grounding, collision, or loss of life.
+* **5 Documentary Artifacts for IMO MSC.428(98) Audits:**
   1. Approved **SMS Cyber Risk Management Manual**
   2. **Vessel Cyber Asset Inventory & Risk Register**
   3. **AIS Pilot Plug Physical Seal Log**
   4. **USB / Removable Media Scan Log** (air-gapped hygiene station)
   5. **Vendor Remote Access Permits & Quarterly Crew Drill/Training Logs**
-* **STCW Regulation VI/6 Competence (Chapter 38):**
+* **STCW Regulation VI/6 Competence:**
   * **Table A-VI/6-1:** Basic Security Awareness for **all crew/ratings** (phishing, USB hygiene, reporting).
   * **Table A-VI/6-2:** Designated Security Duties for **SSOs, Watch Officers, and Engineers** (risk assessment, access control, anomaly detection, incident playbooks).
-* **Port State Control (PSC) Detention Grounds (Chapter 39):** A PSC officer can detain a ship when clear grounds show the vessel is unseaworthy or unsafe to proceed to sea due to unmitigated cyber compromise of required SOLAS navigation/machinery equipment or systemic SMS failure under the ISM Code.
+* **Port State Control (PSC) Detention Grounds:** A PSC officer can detain a ship when clear grounds show the vessel is unseaworthy or unsafe to proceed to sea due to unmitigated cyber compromise of required SOLAS navigation/machinery equipment or systemic SMS failure under the ISM Code.
 
 ---
 
-## Unit 3: TMSA Element 13 Maturity Stages & Drill Cadence (Chapter 40)
+## Unit 3: TMSA Element 13 Maturity Stages & Drill Cadence
 
 | Stage | TMSA Element 13 Maturity Level | Key Operational Characteristics |
 | :--- | :--- | :--- |
@@ -97,3 +96,9 @@ Drydock is the highest-risk period for a vessel because dozens of shipyard contr
 <summary><strong>Show Answer</strong></summary>
 <p><strong>Correct Answer: B.</strong> SIRE 2.0 verifies physical controls, documented SMS procedures, and live crew behavior across all ranks.</p>
 </details>
+
+---
+
+## Unit 7: Course Completion & Next Steps
+* **Review Key Terms:** Keep the **[Common Man's IT/OT Dictionary](glossary.md)** handy for quick revision before your MMD oral exam.
+* **Apply Your Skills:** Practice live NMEA, AIS, GNSS, and Modbus security checks in the **[MCAII Cyber Labs Catalog &rarr;](labs-catalog.md)**
